@@ -203,6 +203,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         #about-me,
         #education,
         #project-cases,
+        #current-role,
         #internships,
         #contact {
             scroll-margin-top: 86px;
@@ -699,6 +700,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             line-height: 1.6;
         }
 
+        .edu-header.is-static {
+            cursor: default;
+        }
+
+        .edu-content.is-static {
+            max-height: none;
+            overflow: visible;
+        }
+
         .edu-item.active .icon {
             transform: rotate(45deg);
         }
@@ -1071,6 +1081,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a href="#about-me">ABOUT ME</a>
             <a href="#education">EDUCATION</a>
             <a href="#project-cases">CASES</a>
+            <a href="#current-role">CURRENT ROLE</a>
             <a href="#internships">INTERNSHIPS</a>
             <a href="#contact">CONTACT</a>
             <a class="nav-cv-button" href="CV - Jasmine Ramsten.pdf" download>Download my CV</a>
@@ -1177,6 +1188,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
             <button class="carousel-btn next" type="button" aria-label="Next case">&#8250;</button>
+        </div>
+    </section>
+
+    <section class="education-section" id="current-role">
+        <h2 class="title">CURRENT ROLE</h2>
+
+        <div class="edu-item">
+            <div class="edu-header is-static">
+                <h3>WEB EXPRESS</h3>
+            </div>
+            <div class="edu-content is-static">
+                <p class="intern-role">Growth Manager</p>
+                <p class="intern-date">Sep 2026 - Present</p>
+                <ul>
+                    <li>Own client growth projects from digital strategy and production to launch and optimization</li>
+                    <li>Plan and run paid campaigns across Meta, TikTok, LinkedIn and Google Ads</li>
+                    <li>Develop content plans and lead production with designers, photographers and videographers</li>
+                    <li>Set up tracking in GA4 and GTM, and present results and next steps to clients</li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -1309,7 +1340,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </footer>
 
     <script>
-        const headers = document.querySelectorAll('.edu-header');
+        const headers = document.querySelectorAll('.edu-header[role="button"]');
 
         function toggleItem(header) {
             const item = header.parentElement;
