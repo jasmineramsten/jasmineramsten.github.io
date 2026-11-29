@@ -1342,6 +1342,111 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 font-size: 0.85rem;
             }
         }
+
+        .contact-v2 {
+            margin-top: 110px;
+        }
+
+        .contact-v2-top {
+            border-top: 1px solid var(--line);
+        }
+
+        .contact-v2-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .contact-v2-copy {
+            padding: 64px 0 72px;
+        }
+
+        .contact-v2-title {
+            margin: 0;
+            font-size: clamp(2.8rem, 5.4vw, 5rem);
+            font-weight: 800;
+            white-space: nowrap;
+            letter-spacing: -0.04em;
+            line-height: 0.95;
+            text-transform: lowercase;
+        }
+
+        .contact-v2-sub {
+            margin: 18px 0 34px;
+            font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+            line-height: 1.4;
+            color: #6b7280;
+        }
+
+        .contact-v2-list {
+            margin: 40px 0 0;
+            max-width: 420px;
+            border-top: 1px solid #e5e5e5;
+        }
+
+        .contact-v2-list div {
+            display: grid;
+            grid-template-columns: 110px 1fr;
+            align-items: baseline;
+            padding: 13px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .contact-v2-list dt {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #4a4a4a;
+        }
+
+        .contact-v2-list dd {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 1.15rem;
+        }
+
+        .contact-v2-list a {
+            color: #111;
+            text-decoration: none;
+            background-image: linear-gradient(#111, #111);
+            background-size: 0 1px;
+            background-position: 0 100%;
+            background-repeat: no-repeat;
+            transition: background-size 0.25s ease;
+        }
+
+        .contact-v2-list a:hover {
+            background-size: 100% 1px;
+        }
+
+        .contact-v2-photo {
+            justify-self: center;
+            width: 100%;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            margin: 64px 0 72px;
+            display: block;
+        }
+
+        @media (max-width: 760px) {
+            .contact-v2-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-v2-copy {
+                padding: 48px 0 8px;
+            }
+
+            .contact-v2-photo {
+                width: 100%;
+                margin: 0 0 56px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1571,30 +1676,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </section>
 
-    <footer class="site-footer" id="contact">
-        <div class="footer-inner">
-            <div class="footer-main">
-                <div class="footer-left">
-                    <h3 class="contact-hero-title">Contact</h3>
+    <footer class="contact-v2" id="contact">
+        <div class="contact-v2-top">
+            <div class="contact-v2-inner">
+                <div class="contact-v2-copy">
+                    <h2 class="contact-v2-title">contact me</h2>
+                    <dl class="contact-v2-list">
+                        <div><dt>Email</dt><dd><a href="mailto:jasmineramsten@live.se">jasmineramsten@live.se</a></dd></div>
+                        <div><dt>Phone</dt><dd><a href="tel:+46708785656">+46 70 878 56 56</a></dd></div>
+                        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jasmine-ramsten" target="_blank" rel="noopener noreferrer">jasmine-ramsten</a></dd></div>
+                        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/jasmineramsten/" target="_blank" rel="noopener noreferrer">@jasmineramsten</a></dd></div>
+                    </dl>
                 </div>
-                <div class="footer-right">
-                    <div class="connect-row">
-                        <p class="connect-label">Email</p>
-                        <p class="connect-value"><a href="mailto:jasmineramsten@live.se">jasmineramsten@live.se</a></p>
-                    </div>
-                    <div class="connect-row">
-                        <p class="connect-label">Phone</p>
-                        <p class="connect-value"><a href="tel:+46708785656">+46 70 878 56 56</a></p>
-                    </div>
-                    <div class="connect-row">
-                        <p class="connect-label">LinkedIn</p>
-                        <p class="connect-value"><a href="https://www.linkedin.com/in/jasmine-ramsten" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/jasmine-ramsten</a></p>
-                    </div>
-                    <div class="connect-row">
-                        <p class="connect-label">Instagram</p>
-                        <p class="connect-value"><a href="https://www.instagram.com/jasmineramsten/" target="_blank" rel="noopener noreferrer">instagram.com/jasmineramsten</a></p>
-                    </div>
-                </div>
+                <img class="contact-v2-photo" src="contact-photo.jpg" alt="Jasmine Ramsten">
             </div>
         </div>
     </footer>
