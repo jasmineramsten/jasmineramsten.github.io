@@ -1069,6 +1069,111 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: none;
   }
 }
+
+        .about-card {
+            display: grid;
+            grid-template-columns: 0.82fr 1.18fr;
+            background: #fff;
+            padding: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 24px 34px 40px rgba(0, 0, 0, 0.28);
+        }
+
+        .about-card-photo {
+            margin: 0;
+            aspect-ratio: 4 / 5;
+        }
+
+        .about-card-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .about-card-text {
+            align-self: center;
+            justify-self: center;
+            width: min(480px, 86%);
+            padding: 40px 0;
+        }
+
+        .about-card-title {
+            margin: 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #d9d9d9;
+            line-height: 0;
+        }
+
+        .about-card-title img {
+            height: clamp(52px, 6vw, 76px);
+            width: auto;
+            display: block;
+        }
+
+        .about-card-lede {
+            margin: 12px 0 0;
+            font-family: "Times New Roman", Times, serif;
+            font-size: clamp(1.05rem, 1.4vw, 1.15rem);
+            line-height: 1.3;
+            text-align: justify;
+        }
+
+        .about-card-note {
+            margin-top: 40px;
+            padding-top: 10px;
+            border-top: 1px solid #e5e5e5;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .about-card-note p {
+            grid-column: 2;
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 0.72rem;
+            line-height: 1.4;
+        }
+
+        .about-card-portfolio {
+            margin: 52px 0 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #d9d9d9;
+            font-size: clamp(1.8rem, 2.6vw, 2.15rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1;
+        }
+
+        .about-card-note.is-caption {
+            margin-top: 8px;
+            padding-top: 0;
+            border-top: 0;
+        }
+
+        @media (max-width: 760px) {
+            .about-card {
+                grid-template-columns: 1fr;
+                box-shadow: 12px 18px 28px rgba(0, 0, 0, 0.22);
+            }
+
+            .about-card-text {
+                width: 100%;
+                padding: 28px 10px 18px;
+            }
+
+            .about-card-lede {
+                text-align: left;
+            }
+
+            .about-card-note {
+                grid-template-columns: 1fr;
+            }
+
+            .about-card-note p {
+                grid-column: 1;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1103,18 +1208,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
 
     <section class="about-section" id="about-me">
-        <div class="about-layout">
-            <div class="about-copy">
-                <p class="about-section-label">ABOUT ME</p>
-                <h2 class="about-title">Jasmine Ramsten Stockholm, SWE</h2>
-                <p class="about-body">I am a growth marketer and creative strategist focused on building strong brand positions through audience insight, clear storytelling, and measurable digital performance. My work sits in the intersection between brand and business, where creative direction, channel strategy, and optimization come together to move both engagement and conversion. I enjoy translating complex data into clear actions, shaping campaigns that feel culturally relevant, and developing communication that creates both short-term results and long-term brand equity. I am especially driven by projects where experimentation, structure, and creative ambition are equally important.</p>
+        <article class="about-card">
+            <figure class="about-card-photo">
+                <img src="jasmine.jpg" alt="Jasmine Ramsten">
+            </figure>
+            <div class="about-card-text">
+                <h2 class="about-card-title"><img src="sigantur.png" alt="Jasmine Ramsten"></h2>
+                <p class="about-card-lede">Jasmine Ramsten builds digital growth for brands that want to be both loved and measurable. She works where brand meets performance, turning audience insight into campaigns across Meta, Google, LinkedIn and TikTok, and tracking every step back to what actually drives results.</p>
+                <div class="about-card-note"><p>+18% web sales in four weeks for DRM&#8209;LND.<br>+125% web sessions for Boco Atelier.</p></div>
+                <h3 class="about-card-portfolio">Portfolio</h3>
+                <div class="about-card-note is-caption"><p>Stockholm &middot; Growth Manager at WEB Express</p></div>
             </div>
-            <div class="about-media" aria-label="Image placeholders">
-                <div class="about-media-main">
-                    <img src="jasmine.jpg" alt="Jasmine Ramsten">
-                </div>
-            </div>
-        </div>
+        </article>
     </section>
 
     <section class="about-statement">
