@@ -1285,6 +1285,63 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 grid-template-columns: 34px 1fr;
             }
         }
+
+        .hero-photo {
+            background: #fff;
+            padding: 28px 0 10px;
+            overflow: hidden;
+        }
+
+        .hero-photo-band {
+            position: relative;
+        }
+
+        .hero-photo-img {
+            width: 100%;
+            height: min(62vh, 560px);
+            object-fit: cover;
+            object-position: 50% 48%;
+            display: block;
+        }
+
+        .hero-photo-sig {
+            position: absolute;
+            left: -2%;
+            top: -4%;
+            width: 104%;
+            pointer-events: none;
+        }
+
+        .hero-photo-mark {
+            max-width: 1200px;
+            margin: 24px auto 0;
+            padding: 0 48px;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 1rem;
+            letter-spacing: 0.14em;
+            color: #2b2622;
+        }
+
+        .hero-photo-mark.is-top {
+            margin: 0 auto 28px;
+        }
+
+        @media (max-width: 640px) {
+            .hero-photo-img {
+                height: 70vh;
+            }
+
+            .hero-photo-sig {
+                top: 4%;
+                left: -6%;
+                width: 112%;
+            }
+
+            .hero-photo-mark {
+                padding: 0 18px;
+                font-size: 0.85rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1304,18 +1361,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </nav>
 
-    <section class="hero">
-        <div class="hero-welcome">
-            <div>
-                <p class="hero-welcome-top">GROWTH MARKETING</p>
-                <p class="hero-welcome-bottom">Portfolio<span class="hero-welcome-year">2026</span></p>
-            </div>
-            <div class="hero-meta">
-                <p class="hero-meta-left">GROWTH MARKETING</p>
-                <p class="hero-meta-center">JASMINE RAMSTEN</p>
-                <p class="hero-meta-right"><a href="mailto:jasmineramsten@live.se">JASMINERAMSTEN@LIVE.SE</a></p>
-            </div>
+    <section class="hero-photo" aria-label="Jasmine Ramsten portfolio">
+        <p class="hero-photo-mark is-top">PORTFOLIO</p>
+        <div class="hero-photo-band">
+            <img class="hero-photo-img" src="hero-nyc.jpg" alt="Jasmine Ramsten in New York">
+            <img class="hero-photo-sig" src="signature-white.png" alt="Jasmine Ramsten">
         </div>
+        <p class="hero-photo-mark">JASMINE RAMSTEN</p>
     </section>
 
     <section class="about-section" id="about-me">
